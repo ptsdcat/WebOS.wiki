@@ -10,7 +10,6 @@ closeWindow(windowId);
 focusWindow(windowId);
 
 
-
 ### File System
 ```typescript
 // File operations
