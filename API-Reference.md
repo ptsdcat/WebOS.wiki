@@ -1,4 +1,3 @@
-## API Reference
 ### Window Management
 ```typescript
 // Create new window
