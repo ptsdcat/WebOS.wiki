@@ -1,4 +1,4 @@
-## Adding New Applications
+### Adding New Applications
 
 1. **Create Application Component**
    ```typescript
@@ -12,6 +12,7 @@
      );
    };
    ```
+
 2. **Register in Desktop**
    ```typescript
    // Add to getDefaultDesktopApps in Desktop.tsx
@@ -22,6 +23,7 @@
      description: 'My custom application' 
    }
    ```
+
 3. **Add to App Launcher**
    ```typescript
    // Update AppLauncher.tsx to handle the new app
