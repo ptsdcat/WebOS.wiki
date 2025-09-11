@@ -1,5 +1,3 @@
-## Core Tables
-
 ### User Tabels
 ```typescript
 export const users = pgTable("users", {
