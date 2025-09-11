@@ -1,13 +1,37 @@
 ### Window Management
 ```typescript
-// Create new window
-const windowId = createWindow('app-id', 'Window Title', 'icon-name');
-
-// Window operations
-minimizeWindow(windowId);
-maximizeWindow(windowId);
-closeWindow(windowId);
-focusWindow(windowId);
+// useWindowManager hook usage
+const WindowManager = () => {
+  const { 
+    windows, 
+    openWindow, 
+    closeWindow, 
+    focusWindow,
+    currentWorkspace,
+    switchWorkspace
+  } = useWindowManager();
+  const handleOpenApp = (appId: string) => {
+    openWindow({
+      id: `${appId}-${Date.now()}`,
+      title: 'Application',
+      component: AppComponent,
+      position: { x: 100, y: 100 },
+      size: { width: 800, height: 600 }
+    });
+  };
+  return (
+    <div className="desktop-container">
+      {windows.map(window => (
+        <WindowWrapper
+          key={window.id}
+          window={window}
+          onClose={() => closeWindow(window.id)}
+          onFocus={() => focusWindow(window.id)}
+        />
+      ))}
+    </div>
+  );
+};
 ```
 
 ### File System
