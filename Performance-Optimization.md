@@ -18,7 +18,7 @@ const { data: files } = useQuery({
 });
 ```
 
-### Lazy loading components
+### Lazy Loading Components
 ```typescript
 const HeavyApp = React.lazy(() => 
 import('./components/apps/HeavyApp'));
