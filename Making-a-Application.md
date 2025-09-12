@@ -1,6 +1,6 @@
 ### Adding New Applications
 
-1. **Create Application Component**
+### Create Application Component
    ```typescript
    // client/src/components/apps/MyApp.tsx
    export const MyApp: FC = () => {
@@ -13,7 +13,7 @@
    };
    ```
 
-2. **Register in Desktop**
+### Register in Desktop
    ```typescript
    // Add to getDefaultDesktopApps in Desktop.tsx
    { 
@@ -24,7 +24,7 @@
    }
    ```
 
-3. **Add to App Launcher**
+### Add to App Launcher
    ```typescript
    // Update AppLauncher.tsx to handle the new app
    case 'my-app':
